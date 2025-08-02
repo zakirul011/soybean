@@ -1,0 +1,422 @@
+/* All desktop. */
+@media (min-width: 768px) and (max-width: 1500px) {
+   h1 {font-size: 48px;}
+   h2 {font-size: 36px;}
+   h3 {font-size: 28px;}
+   h4 {font-size: 25px;}
+   h5 {font-size: 18px;}
+   h6 {font-size: 15px;}
+   body {
+      font-size: 15px;
+   }
+   .site-btn {
+      font-size: 14px;
+   }
+   /* header */
+   .circle-btn, .play-btn {
+      font-size: 16px;
+   }
+   .logo {
+      margin: -.5em 0;
+   }
+   .header-area.sticky .logo {
+      width: 80%;
+   }
+   .mainmenu li a {
+      font-size: 14px;
+   }
+   .icon {
+      font-size: 18px;
+   }
+   .header-top {
+      padding: .8em 0;
+   }
+   /* hero */
+   .slick-arrow {
+      font-size: 14px;
+   }
+   
+   /* about */
+   .about-area .float-list img{
+      width: 50px;
+   }
+   /* product */
+   .product-text {
+      padding-right: 10%;
+   }
+   .product-slider {
+      --bs-gutter-x: 2rem;
+   }
+   .slick-arrow {
+      left: -6%;
+   }
+   .slick-arrow.slick-next {
+      right: -6%;
+      left: auto;
+   }
+   .bottom-left-arrows .slick-arrow {
+      left: 0;
+   }
+
+   /* feature */
+   .feature-item {
+      font-size: 12px;
+   }
+   .feature-area {
+      padding-top: 200px;
+      padding-bottom: 120px;
+   }
+
+   /* promo */
+   .promo-img-inner .play-btn {
+      font-size: 20px;
+   }
+   /* order */
+   .order-area h2 {
+      font-size: 55px;
+   }
+   .order-area .site-btn {
+      font-size: 18px;
+   }
+   /* gallery */
+   .gallery-inner .circle-btn {
+      font-size: 13px;
+   }
+   .gallery-inner h6 {
+      font-size: 18px;
+   }
+   .gallery-item {
+      height: 280px;
+   }
+
+   /* blog */
+   .blog-item h6 {
+      font-size: 13px;
+   }
+   .blog-item h5 {
+      font-size: 16px;
+   }
+
+   /* testimony */
+   .faq-wrapper {
+      padding: 2em;
+   }
+   .testimony-title img {
+      width: 2.2em;
+   }
+
+   /* cta */
+   .boxed-btn {
+      padding: 1em 2.5em;
+   }
+   .nice-select, input, textarea {
+      padding: 15px;
+      padding-left: 20px;
+   }
+}
+
+/* Normal desktop :1200px. */
+@media (min-width: 1200px) and (max-width: 1500px) {
+   h1 {font-size: 70px;}
+   h2 {font-size: 50px;}
+   h3 {font-size: 35px;}
+   h4 {font-size: 28px;}
+   .container {
+      max-width: 1080px;
+   }
+   .logo {
+      width: 80%;
+   }  
+   .header-area.sticky .logo {
+      width: 60%;
+   }
+   .feature-area {
+      padding-top: 300px;
+      padding-bottom: 200px;
+   }
+   .feature-item {
+      font-size: 13px;
+   }
+}
+
+/* Normal desktop :992px. */
+@media (min-width: 992px) and (max-width: 1199px) {
+   .container {
+      max-width: 920px;
+   }
+   .header-area.sticky .logo {
+      width: 95%;
+   }   
+   .feature-area {
+      padding-top: 250px;
+      padding-bottom: 170px;
+   }
+}
+
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+   .container {
+      max-width: 730px;
+   }
+   .promo-area .container,
+   .detail-area .container,
+   .product-area .container,
+   .hero-area .container {
+      max-width: 670px;
+   }
+   .product-text .site-btn {
+      font-size: 12px;
+   }
+   .product-text p {
+      font-size: 14px;
+   }
+   .feature-icon {
+      font-size: 8px;
+   }
+   .detail-slide .section-content {
+      padding: 10%;
+      padding-left: 0;
+   }
+}
+
+/* small mobile :320px. */
+@media (max-width: 767px) {
+   h1 {font-size: 32px;}
+   h2 {font-size: 24px;}
+   h3 {font-size: 22px;}
+   h4 {font-size: 19px;}
+   h5 {font-size: 16px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+   #scrollUp {
+      border-radius: 3px;
+      bottom: 30px;
+      height: 30px;
+      right: 20px;
+      width: 30px;
+      font-size: 20px;
+   }
+
+   /* header area */
+   .logo {
+      padding: 0.8em 1.2em;
+      width: 30%;
+      margin: -.2em 0;
+   }
+   .header-area.sticky .logo {
+      width: 28%;
+      margin: -.1em 0;
+   }
+   .icon {
+      font-size: 18px;
+   }
+   /* hero */
+   .site-btn {
+      font-size: 12px;
+   }
+   .circle-btn, .play-btn {
+      font-size: 14px;
+   }
+   .inline-group > * + * {
+      margin-right: var(--bs-gutter-x);
+   }
+   .hero-img {
+      padding-top: 100%;
+      margin-right: 0;
+   }
+   .slick-arrow {
+      position: absolute;
+      font-size: 14px;
+   }
+   .slick-slider {
+      padding-bottom: 60px;
+   }
+   .hero-slider{
+      padding-bottom: 0;
+   }
+   .detail-slider{
+      padding-bottom: 90px;
+   }
+   .styled-arrow .slick-arrow,
+   .hero-slider .slick-arrow,
+   .bottom-left-arrows .slick-arrow,
+   .promo-slider .slick-arrow,
+   .slick-arrow {
+      left: calc(50% - 48px);
+      bottom: 0;
+      top: auto;
+      transform: none !important;
+      height: 3em;
+      width: 3em;
+   }
+   .styled-arrow .slick-arrow.slick-next,
+   .slick-arrow.slick-next {
+      right: calc(50% - 48px);
+      left: auto;
+   }
+   .styled-arrow .slick-arrow.slick-next,
+   .styled-arrow .slick-arrow {
+      height: 3em;
+      width: 3em;
+      text-align: center;
+      clip-path: none;
+   }
+   .styled-arrow .slick-arrow.slick-next i,
+   .styled-arrow .slick-arrow i {
+      transform: none;
+   }
+   .detail-slider .slick-arrow{
+      bottom: 20px;
+   }
+   /* about */
+   .about-img-behind {
+      width: 140%;
+   }
+   .section-content {
+      text-align: center;
+   }
+   .about-area .absolute-img.right-bottom {
+      width: 28%;
+   }
+   .about-area .float-list img {
+      width: 45px;
+   }
+
+   /* product */
+   .product-text {
+      padding-right: 12%;
+   }
+
+   /* feature */
+   .feature-middle {
+      width: 100%;
+      padding-top: 100%;
+      position: relative;
+      transform: none !important;
+      left: 0 !important;
+      top: 0 !important;
+      margin-bottom: 30px;
+   }
+   .feature-content > .row > div:nth-child(2n) .feature-item,
+   .feature-item {
+      text-align: center;
+      font-size: 14px;
+      flex-direction: column-reverse;
+   }
+   .feature-content > .row > div:nth-child(2n) {
+      margin-left: 0;
+   }
+   .feature-content > .row > div:nth-child(2n) .feature-icon,
+   .feature-icon {
+      margin: 0;
+      margin-bottom: 15px;
+   }
+   .feature-icon {
+      font-size: 12px;
+   }
+   .feature-area {
+      padding-top: 120px;
+      padding-bottom: 55px;
+   }
+
+   /* detail */
+   .inline-list li {
+      margin: 0 5px;
+   }
+   .inline-list ul {
+      margin: 0 -5px;
+   }
+   .detail-img {
+      padding-top: 0;
+      margin-right: 0;
+   }
+   .detail-slide {
+      padding: 20px;
+   }
+
+   /* order */
+   .order-area h2 {
+      font-size: 34px;
+   }
+   .order-area .site-btn {
+      font-size: 14px;
+      padding: 0.6em 3em;
+   }
+   .gallery-inner .circle-btn {
+      font-size: 12px;
+   }
+   .gallery-inner h6 {
+      font-size: 14px;
+   }
+   .gallery-item {
+      height: 300px;
+   }
+
+   /* blog */
+   .blog-item h5 {
+      font-size: 16px;
+   }
+   .blog-item h6 {
+      font-size: 12px;
+   }
+   .blog-item .section-content {
+      padding: .8em;
+   }
+   /* promo */
+   .promo-img-inner .play-btn {
+      font-size: 18px;
+   }
+   /* faq */
+   .faq-wrapper {
+      padding: 2em;
+   }
+   .testimony-title img {
+      width: 2em;
+   }
+   .testimony-title h4 {
+      margin-left: 10px;
+   }
+   .testimony-content {
+      text-align: center;
+   }
+   .testimony-text {
+      padding: 1.5em;
+   }
+   .client-img {
+      width: 80px;
+   }
+   .client-info h5 {
+      margin-left: 10px;
+   }
+
+   /* cta */
+   .nice-select, input, textarea {
+      padding: 13px;
+      padding-left: 18px;
+   }
+   .boxed-btn {
+      padding: 1em 2.2em;
+   }
+   .cta-img {
+      margin-top: -15%;
+      text-align: center;
+      padding: 0 30%;
+   }
+   /* footer */
+   .footer-logo img {
+      width: 120px;
+   }
+   .copyright {
+      font-size: 12px;
+   }
+}
+
+/* Large Mobile :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+   .container {
+      max-width: 350px;
+   }
+}
+
